@@ -1,4 +1,4 @@
-bottle==0.13.4
+bottle==0.13.5
 cffi==2.1.1
 cryptography==50.0.2
 defusedxml==0.7.1
