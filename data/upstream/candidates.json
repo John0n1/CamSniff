@@ -7,17 +7,17 @@
       "source": "cameradar",
       "repository": "Ullaakut/cameradar",
       "path": "internal/dict/assets/routes",
-      "commit": "fe8eace80f7fd98475f8f8994af543652a0ef53d",
+      "commit": "a639908e3251a6019e0c98b439211af9d8a15682",
       "license": "MIT",
-      "url": "https://github.com/Ullaakut/cameradar/blob/fe8eace80f7fd98475f8f8994af543652a0ef53d/internal/dict/assets/routes"
+      "url": "https://github.com/Ullaakut/cameradar/blob/a639908e3251a6019e0c98b439211af9d8a15682/internal/dict/assets/routes"
     },
     "nuclei-dahua-panel": {
       "source": "nuclei-dahua-panel",
       "repository": "projectdiscovery/nuclei-templates",
       "path": "http/exposed-panels/dahua-web-panel.yaml",
-      "commit": "a638cbe6c48f164725ec31fd6fd90eebfd063037",
+      "commit": "209dbe0f51e9e7ce78adb8906afbf9d47de629ac",
       "license": "MIT",
-      "url": "https://github.com/projectdiscovery/nuclei-templates/blob/a638cbe6c48f164725ec31fd6fd90eebfd063037/http/exposed-panels/dahua-web-panel.yaml"
+      "url": "https://github.com/projectdiscovery/nuclei-templates/blob/209dbe0f51e9e7ce78adb8906afbf9d47de629ac/http/exposed-panels/dahua-web-panel.yaml"
     }
   },
   "rejected_unsafe_routes": 10,
