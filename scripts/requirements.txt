@@ -7,4 +7,4 @@ ivre==0.9.20
 pycparser==3.12
 pymongo==4.20.3
 pyOpenSSL==26.4.0
-PyYAML==6.0.4
+PyYAML==6.0.5
